@@ -1,0 +1,21 @@
+body{
+    background-color: rgb(10, 63, 17);
+}
+
+h1, h2, p{
+    color: aliceblue;
+}
+a{
+    color: white;
+}
+header{
+    background-color: firebrick;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+}
+ul{
+    text-align: center;
+    list-style-type: none;
+}
